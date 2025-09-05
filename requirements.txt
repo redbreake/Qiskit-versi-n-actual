@@ -2,3 +2,5 @@ docplex
 qiskit-optimization
 qiskit
 qiskit-aer
+matplotlib
+pulp
